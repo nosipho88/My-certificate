@@ -1,0 +1,1 @@
+This repository houses certifications demonstrating my expertise in professional development, technical support, artificial intelligence, and infrastructure engineering, structured according to the SFIA framework.
